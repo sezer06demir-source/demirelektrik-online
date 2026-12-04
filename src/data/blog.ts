@@ -1875,6 +1875,68 @@ export const posts: BlogPost[] = [
       { label: 'Göksu’da Kaçak Akım Rölesi Sürekli Atıyorsa', href: '/rehber/goksu-kacak-akim-rolesi-surekli-atiyor' },
     ],
   },
+  {
+    slug: 'eryaman-eski-etap-otomat-sigorta-yoruluyor',
+    title: 'Etimesgut Eryaman Elektrikçi 0506 092 58 16 | Eski Etaplarda Otomat Sigorta Yük Yokken Neden Düşüyor?',
+    description:
+      'Eryaman’ın 1–4. etaplarındaki eski bloklarda otomat sigorta hiçbir cihaz çalışmazken bile düşebiliyor. Sebep genelde otomatın kendisinin yorulması. Demir Elektrik acil servis: 0506 092 58 16.',
+    keyword: 'Eryaman elektrikçi',
+    date: '2026-12-04',
+    readingMin: 6,
+    excerpt:
+      'Eryaman’ın 90’lı yıl bloklarında bazı daireler tuhaf bir şikâyetle arıyor: hiçbir cihaz çalışmıyor ama sigorta kendiliğinden düşüyor. Bu çoğu zaman kaçak değil, yorulmuş bir otomatın yaptığı iştir.',
+    intro:
+      'Eryaman’ın 1–4. etaplarındaki bloklardan aldığımız çağrılarda tuhaf bir şikâyet var: “Hiçbir şey çalışmıyordu, sigorta kendi kendine düştü.” İnsanlar bunu kaçak akım ya da gizli bir arıza sanıyor, oysa çoğu zaman sebep çok daha basit: otomatın kendisi yorulmuş. Bu blokların panoları ilk günden beri değişmemiş, otomatlar da yıllardır aynı yayla çalışıyor.',
+    sections: [
+      {
+        h: 'Otomat sigorta yüksüz bile nasıl düşer?',
+        p: [
+          'Kısa cevap: otomatın içindeki mekanik yay ve kontak zamanla yorulur, belirlediği akım değerinin çok altında bile tetiklenmeye başlar. Bu bir elektrik kaçağı değil, parçanın ömrünü doldurmasıdır; test butonuna dokunmadan, hiçbir cihaz çalışmazken kendiliğinden düşmesi bunun en net işaretidir.',
+          'Eryaman’daki 1–4. etap bloklarında bu otomatlar 90’lı yıllardan beri aynı panoda duruyor. Otuz yıla yaklaşan bir mekanik parça için bu normal bir yaşlanma, arıza değil; değiştirmek tek kalıcı çözüm.',
+        ],
+      },
+      {
+        h: 'Yorulmuş otomatla kaçak akımı nasıl ayırt ediyoruz?',
+        p: [
+          'Otomat sigorta ile kaçak akım rölesi farklı şeylere bakar; otomat sadece akım miktarını, röle ise akımın toprağa kaçıp kaçmadığını ölçer. Panoda otomat düşmüşse ve röle hiç tepki vermemişse, sorun büyük olasılıkla otomatın kendisindedir.',
+          'Geçen hafta Eryaman 3. Etap’ta baktığımız bir dairede otomat günde iki üç kez, hiçbir cihaz çalışmadan düşüyordu; röle hiç atmamıştı. Otomatı aynı akım değerinde yenisiyle değiştirdiğimizde sorun o anda bitti, yirmi dakikadan uzun sürmedi.',
+        ],
+      },
+      {
+        h: 'Otomatı değiştirirken dikkat edilmesi gereken nedir?',
+        p: [
+          'En önemli nokta, yeni otomatın akım değerinin eskisiyle aynı olması; hattın kesiti ne kadar akımı güvenle taşıyabiliyorsa otomat da ona göre seçilmiş. Daha yüksek amperli bir otomat takmak, kabloyu korumasız bırakıp görünmeyen bir ısınma riski doğurur.',
+          'Otomatla birlikte klemens bağlantılarını da kontrol ediyoruz; yıllar içinde gevşemiş bir vida da benzer belirtiler verebiliyor. İkisini birlikte sıkıp test ederek teslim ediyoruz.',
+        ],
+      },
+      {
+        h: 'Eski etaplarda kaçak akım rölesi de kontrol edilmeli mi?',
+        p: [
+          'Evet. Eryaman’ın eski etaplarında hâlâ kaçak akım rölesi olmayan daireye rastlıyoruz; otomatı yenilerken panoda yer varsa röleyi de ekliyoruz. Röle, otomatın yapmadığı bir işi yapar: toprağa kaçan akımı yakalayıp milisaniyeler içinde hattı keser.',
+          'Topraklaması olmayan bir dairede röle tek başına yeterince işini yapamaz; bu yüzden röleyi takmadan önce topraklamayı ölçüyor, gerekiyorsa onu da tamamlıyoruz.',
+        ],
+      },
+      {
+        h: 'Eryaman’a geldiğimizde nasıl çalışıyoruz?',
+        p: [
+          'Recep Usta ya da Sezer Usta geldiğinde önce panoyu açıp otomatın ne zamandır takılı olduğunu, kaç kez düştüğünü soruyor. Yorulmuş otomatsa aynı akım değerinde yenisiyle değiştiriyor, kaçak şüphesi varsa ölçüm yapıyoruz; ikisi de aynı çağrıda ayırt edilebiliyor.',
+          'Sincan’dan Eryaman Bulvarı üzerinden 1–4. etaplara 15 dakikada geliyoruz. 0506 092 58 16 numarasından 08:00–23:00 arası, hafta sonu dahil her gün ulaşabilirsiniz.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Eryaman’da sigortam hiçbir cihaz çalışmazken düşüyor, bu kaçak akım mı?', a: 'Genelde değil. Hiçbir cihaz çalışmadan kendiliğinden düşen otomat, çoğu zaman yorulmuş bir mekanik parçadır; kaçak akım rölesi atmıyorsa sorun büyük olasılıkla otomatın kendisindedir.' },
+      { q: 'Yorulmuş otomatı değiştirmek ne kadar sürer?', a: 'Genelde yirmi dakika içinde biter; aynı akım değerinde yeni bir otomat takıp klemens bağlantılarını kontrol ediyoruz.' },
+      { q: 'Eski etap dairemde kaçak akım rölesi yok, şart mı?', a: 'Şart. Röle elektrik çarpmasına karşı tek korumadır; panoda yer varsa takarız, ama önce topraklamayı ölçüp onun da sağlıklı olduğundan emin oluruz.' },
+      { q: 'Eryaman’a akşam ya da hafta sonu gelir misiniz?', a: 'Geliriz. 0506 092 58 16’dan 08:00–23:00 arası, cumartesi ve pazar dahil her gün ulaşabilirsiniz.' },
+    ],
+    related: [
+      { label: 'Eryaman Elektrikçi', href: '/hizmet-bolgeleri/eryaman-elektrikci' },
+      { label: 'Etimesgut Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci' },
+      { label: 'Elektrik Panosu Yenileme', href: '/hizmetler/elektrik-panosu-yenileme' },
+      { label: 'Elvankent’te Kaçak Akım Rölesi Sürekli Atıyorsa', href: '/rehber/elvankent-kacak-akim-rolesi-site-dairesi' },
+    ],
+  },
 ];
 
 export const postsSorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
