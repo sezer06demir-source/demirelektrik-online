@@ -1876,6 +1876,80 @@ export const posts: BlogPost[] = [
     ],
   },
   {
+    slug: 'baglica-villa-jenerator-gecis-panosu',
+    title: 'Bağlıca’da Villada Jeneratör Geçiş Panosu: Kış Kesintisinde Elektrik Neden Otomatik Geçmiyor?',
+    description:
+      'Bağlıca’daki villalarda kış kesintisinde jeneratör çalışıyor ama ev elektriksiz kalıyorsa sorun genelde geçiş panosundadır. Doğru kurulum nasıl olmalı? Demir Elektrik: 0506 092 58 16.',
+    keyword: 'Bağlıca elektrikçi',
+    date: '2026-12-11',
+    readingMin: 7,
+    excerpt:
+      'Bağlıca’daki bir villada kış kesintisinde jeneratör çalışmaya başladığı halde evin içi elektriksiz kalmıştı; sorun jeneratörde değil, şehir hattı ile jeneratörü ayıran geçiş panosundaydı. Villalarda doğru jeneratör bağlantısının nasıl olması gerektiğini anlatıyoruz.',
+    intro:
+      'Bağlıca acil elektrikçi çağrılarının kış aylarında artan bir türü var: jeneratör çalışıyor, ses geliyor, ama evin içi hâlâ karanlık. Geçen hafta villa bahçesinde dizel bir jeneratörü olan bir ailede tam bu durumla karşılaştık; jeneratör sorunsuz çalışıyordu ama panoya hiç geçiş yapmıyordu. Bağlıca ve çevresindeki müstakil villalarda bu tabloyu sık görüyoruz, çünkü sorun neredeyse hiçbir zaman jeneratörün kendisinde değil, şehir hattı ile jeneratörü ayıran geçiş panosunda çıkıyor.',
+    sections: [
+      {
+        h: 'Jeneratör çalışırken ev neden elektriksiz kalıyor?',
+        p: [
+          'Doğrudan cevap: aradaki transfer (geçiş) şalteri şehir hattından jeneratöre otomatik ya da elle geçiş yapmıyorsa, jeneratör ürettiği elektriği panoya iletemez ve ev karanlık kalır. Jeneratörün kendisi genelde sağlamdır, suçlu çoğunlukla bu geçiş mekanizmasıdır.',
+          'Bağlıca’daki villada geçiş şalteri yıllardır hiç test edilmemişti; kontaklar paslanmış, elle bile zor hareket ediyordu. Şalteri temizleyip yağlayıp test ettiğimizde geçiş sorunsuz çalıştı, ama bu arızayı önceden fark etmenin tek yolu düzenli test etmekti.',
+        ],
+      },
+      {
+        h: 'Otomatik transfer şalteri (ATS) ile manuel geçiş arasında fark ne?',
+        p: [
+          'Doğrudan cevap: otomatik transfer şalteri (ATS) şehir elektriği kesildiğinde jeneratörü kendi başlatıp panoya bağlar, insan müdahalesine gerek kalmaz; manuel geçişte ise ev sahibi jeneratörü çalıştırıp şalteri elle çevirmek zorundadır. Bağlıca’da gece kesintisi sık olan villalara ATS’yi öneriyoruz, çünkü herkes gece yarısı bahçeye çıkıp jeneratör çalıştıramaz.',
+          'Manuel sistemlerde en kritik kural, şehir hattı ile jeneratörün aynı anda panoya bağlı olmamasıdır. İkisi aynı anda bağlı kalırsa jeneratörden gelen elektrik şehir hattına geri besleme yapabilir, bu hem jeneratöre hem de hat üzerinde çalışan dağıtım ekiplerine ciddi risk oluşturur; geçiş şalteri tam da bunu önlemek için var.',
+        ],
+      },
+      {
+        h: 'Jeneratör panoya her şeyi mi besliyor, yoksa seçili hatları mı?',
+        p: [
+          'Doğrudan cevap: çoğu zaman tüm villayı değil, önceden belirlenmiş öncelikli hatları (kombi pompası, buzdolabı, aydınlatma, güvenlik sistemi) beslemek daha doğrudur, çünkü ev tipi jeneratörlerin gücü sınırlıdır. Klima ve elektrikli ısıtıcı gibi büyük yükleri bu hatlara dahil etmemek gerekir.',
+          'Bağlıca’da kurduğumuz panolarda öncelikli hatları ayrı bir "jeneratör grubu" altında topluyoruz; kesinti anında sadece bu grup jeneratöre geçiyor, geri kalan yüksek tüketimli hatlar devre dışı kalıyor. Bu hem jeneratörü aşırı yüklenmekten koruyor hem de yakıtı daha uzun süre yetiriyor.',
+        ],
+      },
+      {
+        h: 'Geçiş panosu ne sıklıkla test edilmeli?',
+        p: [
+          'Doğrudan cevap: en az üç ayda bir, jeneratörü çalıştırıp geçişi gerçekten yaptırarak test etmek gerekir; sadece jeneratörü boşta çalıştırmak yeterli değildir, çünkü arıza genelde jeneratörde değil geçiş mekanizmasında çıkar. Yük altında test etmeden "jeneratörüm çalışıyor" demek yanıltıcı olabilir.',
+          'Bağlıca’daki villalarda kış öncesi yaptığımız kontrolde geçiş şalterini birkaç kez elle çalıştırıyor, kontakları ve bağlantı noktalarını gözden geçiriyor, gerekirse temizliyoruz. Bu küçük bakım, kesinti anında yaşanacak sürprizi büyük ölçüde önlüyor.',
+        ],
+      },
+      {
+        h: 'Bağlıca’da jeneratör kontrolü ya da kurulumu için ne yapmalı?',
+        p: [
+          'Telefonda jeneratörün marka ve gücünü, evde hangi hatların öncelikli olduğunu soruyoruz; yeni kurulumda önce panoyu ve mevcut hatları görmemiz gerekiyor, tespit sonrası net fiyatı söylüyor, onayınız olmadan işe başlamıyoruz. Mevcut bir sistemde arıza varsa geçiş şalterini ve bağlantılarını yerinde ölçüyoruz.',
+          'Sincan’daki merkezimizden Bağlıca’ya 20–25 dakikada geliyoruz. Haftanın yedi günü 08:00–23:00 arası 0506 092 58 16’dan ulaşabilirsiniz.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'Bağlıca’da jeneratörüm çalışıyor ama ev elektriksiz kalıyor, sorun ne olabilir?',
+        a: 'Genelde jeneratörün kendisi değil, şehir hattı ile jeneratörü ayıran geçiş (transfer) şalteridir. Kontakları ve bağlantıları ölçüp yerinde kontrol ediyoruz.',
+      },
+      {
+        q: 'Otomatik transfer şalteri (ATS) şart mı, manuel geçiş yeterli olmaz mı?',
+        a: 'Manuel geçiş de çalışır ama gece ya da evde kimse yokken sorun çıkarır. Sık kesinti yaşanan villalarda ATS’yi öneriyoruz, çünkü geçiş insan müdahalesi gerektirmez.',
+      },
+      {
+        q: 'Jeneratör evin tamamını mı beslemeli, yoksa seçili hatları mı?',
+        a: 'Ev tipi jeneratörlerin gücü sınırlı olduğu için genelde öncelikli hatları (kombi pompası, buzdolabı, aydınlatma) ayrı bir grupta toplamak daha doğrudur; klima ve ısıtıcı gibi büyük yükler bu gruba girmemeli.',
+      },
+      {
+        q: 'Jeneratörü ne sıklıkla test etmeliyim?',
+        a: 'En az üç ayda bir, sadece boşta çalıştırmakla değil gerçekten geçiş yaptırarak test etmek gerekir; arıza genelde jeneratörde değil geçiş mekanizmasında çıkar.',
+      },
+    ],
+    related: [
+      { label: 'Bağlıca Acil Elektrikçi', href: '/hizmet-bolgeleri/etimesgut-elektrikci/baglica-elektrikci' },
+      { label: 'Villa Elektrik Servisi', href: '/hizmetler/villa-elektrik-servisi' },
+      { label: 'Elektrik Panosu Yenileme', href: '/hizmetler/elektrik-panosu-yenileme' },
+      { label: 'Bağlıca’da Villa Bahçesinde Kaçak Akım', href: '/rehber/baglica-villa-bahce-kacak-akim-sulama-pompasi' },
+    ],
+  },
+  {
     slug: 'eryaman-eski-etap-otomat-sigorta-yoruluyor',
     title: 'Etimesgut Eryaman Elektrikçi 0506 092 58 16 | Eski Etaplarda Otomat Sigorta Yük Yokken Neden Düşüyor?',
     description:
