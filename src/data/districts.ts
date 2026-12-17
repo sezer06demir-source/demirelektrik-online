@@ -107,7 +107,7 @@ export const districts: District[] = [
         },
         {
           q: 'Bahçe aydınlatmasında kaçak var, bulabilir misiniz?',
-          a: 'Evet. Hatları teker teker ayırıp ölçüm yapıyoruz; kaçağın armatürde mi, toprak altındaki kabloda mı olduğunu bulup onarıyoruz.',
+          a: 'Evet. Hatları teker teker ayırıp ölçüm yapıyoruz; kaçağın armatürde mi, toprak altındaki kabloda mı olduğunu bulup tamir ediyoruz.',
         },
         {
           q: 'Atölyemizde bir faz gitti, ne yapmalıyız?',
@@ -374,7 +374,7 @@ export const districts: District[] = [
         },
         {
           title: 'Çayyolu ve Beysukent villaları',
-          text: 'Bahçe aydınlatması, havuz pompası ve otomatik kapı hatları yağmurdan sonra röleyi düşürüyor. Hatları ayırıp kaçağı bulan cihazla ilerliyoruz; sağlam hatları kapatmadan sorunlu bölümü onarıyoruz.',
+          text: 'Bahçe aydınlatması, havuz pompası ve otomatik kapı hatları yağmurdan sonra röleyi düşürüyor. Hatları ayırıp kaçağı bulan cihazla ilerliyoruz; sağlam hatları kapatmadan sorunlu bölümü tamir ediyoruz.',
         },
         {
           title: 'Ofis ve dükkânlar',
@@ -394,7 +394,7 @@ export const districts: District[] = [
         },
         {
           q: 'Villamızda bahçe hattı yüzünden röle atıyor, bulabilir misiniz?',
-          a: 'Evet. Bahçe, havuz ve garaj hatlarını sırayla ayırıp ölçüyoruz; kaçağın olduğu bölümü onarıp diğer hatları çalışır bırakıyoruz.',
+          a: 'Evet. Bahçe, havuz ve garaj hatlarını sırayla ayırıp ölçüyoruz; kaçağın olduğu bölümü tamir edip diğer hatları çalışır bırakıyoruz.',
         },
       ],
       seoTitle: 'Çankaya Acil Elektrikçi | Aynı Gün Arıza Servisi | Demir Elektrik Ankara',
@@ -494,7 +494,7 @@ export const districts: District[] = [
         },
         {
           q: 'Müstakil evimizde bahçe hattı kaçak yapıyor, ne yapmalıyız?',
-          a: 'Bahçe hattının sigortasını indirin, evin geri kalanı çalışmaya devam eder. Biz gelince hattı bölüm bölüm ölçüp kaçağı onarıyoruz.',
+          a: 'Bahçe hattının sigortasını indirin, evin geri kalanı çalışmaya devam eder. Biz gelince hattı bölüm bölüm ölçüp kaçağı tamir ediyoruz.',
         },
       ],
       seoTitle: 'Mamak Acil Elektrikçi | Aynı Gün Arıza Servisi | Demir Elektrik Ankara',
@@ -521,7 +521,7 @@ export const districts: District[] = [
       localNotes: [
         {
           title: 'İncek ve Taşpınar villalarında dış hat',
-          text: 'Villa bahçelerinde aydınlatma, havuz ve sulama hatları toprak altında; ek noktalarına su girince kaçak akım rölesi düşüyor. Hatları teker teker ayırıp ölçüyor, kaçağın olduğu bölümü onarıp diğerlerini çalışır bırakıyoruz.',
+          text: 'Villa bahçelerinde aydınlatma, havuz ve sulama hatları toprak altında; ek noktalarına su girince kaçak akım rölesi düşüyor. Hatları teker teker ayırıp ölçüyor, kaçağın olduğu bölümü tamir edip diğerlerini çalışır bırakıyoruz.',
         },
         {
           title: 'Yeni sitelerde klima ve araç şarj hattı',
@@ -541,7 +541,7 @@ export const districts: District[] = [
         },
         {
           q: 'Villamızda havuz pompası çalışınca röle atıyor, bulabilir misiniz?',
-          a: 'Evet. Pompa hattını, motoru ve toprak altındaki bağlantı kutularını sırayla ölçüyoruz. Kaçak çoğunlukla bir ek noktasında oluyor; onu onarıyoruz.',
+          a: 'Evet. Pompa hattını, motoru ve toprak altındaki bağlantı kutularını sırayla ölçüyoruz. Kaçak çoğunlukla bir ek noktasında oluyor; onu tamir ediyoruz.',
         },
         {
           q: 'Elektrikli araç için garaja şarj hattı çeker misiniz?',
@@ -571,7 +571,7 @@ export const districts: District[] = [
       localNotes: [
         {
           title: 'Toplu konut bloklarında akşam düşen röle',
-          text: 'Altınova ve Merkez\'deki bloklarda akşam 19:00–22:00 arası kombi, fırın ve çamaşır makinesi aynı anda çalışınca kaçak akım rölesi düşüyor. Röleyi iptal etmiyoruz; hangi hattın kaçırdığını cihazla bulup onarıyoruz.',
+          text: 'Altınova ve Merkez\'deki bloklarda akşam 19:00–22:00 arası kombi, fırın ve çamaşır makinesi aynı anda çalışınca kaçak akım rölesi düşüyor. Röleyi iptal etmiyoruz; hangi hattın kaçırdığını cihazla bulup tamir ediyoruz.',
         },
         {
           title: 'Saray\'da yeni site daireleri',

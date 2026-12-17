@@ -15,7 +15,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
         'Etlik\'te sigorta atması, elektrik kesintisi ve iş yeri arızalarına aynı gün müdahale. 08:00–23:00 arası tek numara: 0506 092 58 16.',
       intro: [
         'Etlik, Keçiören\'in hastaneler bölgesi. Sabahtan akşama kadar hareketli; caddelerde eczaneler, kafeler, tıbbi malzeme dükkânları ve üst katlarda yoğun apartman daireleri var. Böyle bir yerde elektrik gittiğinde herkesin işi aksar. Biz Etlik acil elektrikçi çağrılarına önce telefonda kısa bir ön teşhisle başlıyoruz; çoğu zaman sorunun ne olduğunu daha yola çıkmadan anlıyoruz.',
-        'Etlik elektrik arıza taleplerinin büyük kısmı iki başlıkta toplanıyor: apartman dairelerinde tekrar tekrar atan sigorta ve iş yerlerinde bir bölümün aniden elektriksiz kalması. İkisinde de aceleye gelmiyoruz. Panoyu açıyor, hattı ölçüyor, arızanın kaynağını bulup öyle onarıyoruz. İşe başlamadan önce ne yapacağımızı ve ücretini net söylüyoruz.',
+        'Etlik elektrik arıza taleplerinin büyük kısmı iki başlıkta toplanıyor: apartman dairelerinde tekrar tekrar atan sigorta ve iş yerlerinde bir bölümün aniden elektriksiz kalması. İkisinde de aceleye gelmiyoruz. Panoyu açıyor, hattı ölçüyor, arızanın kaynağını bulup öyle tamir ediyoruz. İşe başlamadan önce ne yapacağımızı ve ücretini net söylüyoruz.',
         'Sincan Menderes\'ten Etlik\'e çevre yoluyla geliyoruz. Yola çıkarken sizi arayıp tahmini varış saatini veriyoruz. Haftanın 7 günü 08:00–23:00 arası bu bölgeye çıkıyoruz.',
       ],
       highlightedServices: ['acil-elektrikci', 'sigorta-atmasi', 'isyeri-elektrik-servisi', 'elektrik-kesintisi'],
@@ -105,7 +105,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
         },
         {
           q: 'Yeni dairede kaçak akım rölesi neden atıyor?',
-          a: 'Genellikle sonradan takılan bir cihaz ya da nemli bir priz devresi sebep oluyor. Devreleri sırayla ölçüp hangisinin kaçak yaptığını buluyor, o noktayı onarıyoruz.',
+          a: 'Genellikle sonradan takılan bir cihaz ya da nemli bir priz devresi sebep oluyor. Devreleri sırayla ölçüp hangisinin kaçak yaptığını buluyor, o noktayı tamir ediyoruz.',
         },
         {
           q: 'Aynı gün gelebiliyor musunuz?',
@@ -183,7 +183,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
         'Ayvalı\'da apartman daireleri ve çarşı esnafı için aynı gün elektrik arıza servisi. Telefonda ön teşhis, yerinde net fiyat.',
       intro: [
         'Ayvalı, Keçiören\'in en kalabalık mahallelerinden biri. Sık dokulu apartmanlar, alt katlarda dükkânlar ve hareketli bir çarşı var. Bu yoğunlukta elektrik arızası hızla büyüyor: bir dairedeki sorun sigorta panosu üzerinden komşuyu, komşu da apartmanı etkileyebiliyor. Ayvalı acil elektrikçi çağrılarında bu zinciri erken kesmeye odaklanıyoruz.',
-        'Ayvalı elektrik arıza taleplerinde en sık karşılaştığımız durumlar: dairede tek sigorta atıp bir odanın karanlıkta kalması, çarşıdaki dükkânda tabela ve soğutucunun aynı anda devre dışı kalması, priz ve anahtarların ısınması. Hepsine aynı yaklaşımı uyguluyoruz; ölç, bul, onar. Parça değişimine gerek varsa önce söylüyoruz.',
+        'Ayvalı elektrik arıza taleplerinde en sık karşılaştığımız durumlar: dairede tek sigorta atıp bir odanın karanlıkta kalması, çarşıdaki dükkânda tabela ve soğutucunun aynı anda devre dışı kalması, priz ve anahtarların ısınması. Hepsine aynı yaklaşımı uyguluyoruz; ölç, bul, tamir et. Parça değişimine gerek varsa önce söylüyoruz.',
         'Sincan\'dan Ayvalı\'ya çevre yolu ile geliyoruz. Haftanın her günü 08:00–23:00 arası arayabilirsiniz. Varış saatini yola çıkarken bildiriyoruz.',
       ],
       highlightedServices: ['sigorta-atmasi', 'priz-anahtar-tamiri', 'isyeri-elektrik-servisi', 'acil-elektrikci'],
@@ -351,7 +351,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
         'Aktepe\'de kentsel dönüşüm siteleri ve yamaç konutları için acil elektrik arıza servisi. Aynı gün müdahale, telefonda ön teşhis.',
       intro: [
         'Aktepe, Keçiören\'in yamaç mahallelerinden; son yıllarda kentsel dönüşümle çehresi değişiyor. Eski gecekondu ve iki katlı evlerin yerini yeni siteler alıyor. Bu geçiş döneminde iki farklı tesisat dünyası yan yana: bir tarafta yeni panolu, kaçak akım röleli daireler; diğer tarafta yıllar önce çekilmiş, çoğu ekleme yapılmış eski hatlar. Aktepe acil elektrikçi çağrılarında hangi tarafta olduğunuz yaklaşımımızı belirliyor.',
-        'Yeni sitelerde en sık çağrı avize-spot montajı, ek priz hattı ve teslim sonrası fark edilen küçük tesisat eksikleri. Eski konutlarda ise sigorta atması, yanık koku ve prizlerin çalışmaması öne çıkıyor. Aktepe elektrik arıza taleplerinde ikisini de aynı disiplinle ele alıyoruz: önce ölçüyor, sebebi buluyor, sonra onarıyoruz.',
+        'Yeni sitelerde en sık çağrı avize-spot montajı, ek priz hattı ve teslim sonrası fark edilen küçük tesisat eksikleri. Eski konutlarda ise sigorta atması, yanık koku ve prizlerin çalışmaması öne çıkıyor. Aktepe elektrik arıza taleplerinde ikisini de aynı disiplinle ele alıyoruz: önce ölçüyor, sebebi buluyor, sonra tamir ediyoruz.',
         'Sincan Menderes\'ten Aktepe\'ye çevre yolu üzerinden geliyoruz. 08:00–23:00 arası haftanın 7 günü çağrı alıyoruz. İşe başlamadan önce ücreti net söylüyoruz.',
       ],
       highlightedServices: ['ev-elektrik-tesisati', 'avize-spot-montaji', 'sigorta-atmasi', 'acil-elektrikci'],
@@ -388,7 +388,7 @@ export const keciorenNeighborhoods: Neighborhood[] = [
           a: 'Ana şalteri hemen kapatın, kokunun geldiği yere dokunmayın. Bu gevşek bağlantı belirtisidir ve yangına dönüşebilir. Bizi arayın; öncelikli olarak geliyoruz.',
         },
         {
-          q: 'Kentsel dönüşüm öncesi eski evimizde geçici onarım yapar mısınız?',
+          q: 'Kentsel dönüşüm öncesi eski evimizde geçici tamir yapar mısınız?',
           a: 'Evet. Yıkılacak binada büyük yenileme mantıklı değil; güvenli ve ekonomik geçici çözüm uyguluyoruz. Durumu gösterip seçenekleri anlatıyoruz.',
         },
       ],

@@ -99,7 +99,7 @@ export const servicesC: Service[] = [
       'Buzdolabı gibi bozulacak yükleriniz varsa bunu telefonda söyleyin, sıralamayı ona göre yaparız.',
     ],
     practical: [
-      { label: 'Ortalama süre', value: 'Tespit 30–60 dk, onarım arızaya göre' },
+      { label: 'Ortalama süre', value: 'Tespit 30–60 dk, tamir arızaya göre' },
       { label: 'Ücret', value: 'Tespit sonrası, işe başlamadan söylenir' },
       { label: 'Ölçüm', value: 'Kaçak akım ve yalıtım testi yapılır' },
     ],
@@ -147,7 +147,7 @@ export const servicesC: Service[] = [
       '08:00–23:00 arası telefonu elektrikçi açar, sizi sıraya değil teşhise alır',
       'Konumunuza en yakın ekibi yönlendirip gerçekçi varış saati veririz',
       'Yoldayken gecikme olursa arayıp haber veririz',
-      'Akşam çağrılarında önce güvenliği sağlar, kalıcı onarımı gerekiyorsa ertesi güne planlarız',
+      'Akşam çağrılarında önce güvenliği sağlar, kalıcı tamiri gerekiyorsa ertesi güne planlarız',
       'Gece gelen mesajları sabah 08:00\'de ilk sırada değerlendiririz',
       'Şebeke kaynaklı kesintilerde sizi doğru yere yönlendirir, boşuna ücret almayız',
     ],

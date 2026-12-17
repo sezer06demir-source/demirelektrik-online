@@ -26,7 +26,7 @@ export const servicesA: Service[] = [
       'Gelince önce panoya bakar, hangi hattın sorunlu olduğunu ölçü aletiyle buluruz',
       'Tehlikeli noktayı (ısınan bağlantı, açık uç, eriyen kablo) ilk iş devre dışı bırakırız',
       'Arızayı ve ne yapılacağını size gösteririz; fiyatı işe başlamadan söyleriz',
-      'Onayınızla onarımı aynı ziyarette bitirir, çalıştırıp test ederiz',
+      'Onayınızla tamiri aynı ziyarette bitirir, çalıştırıp test ederiz',
       'Araçta sigorta, röle, priz, anahtar ve kablo bulundururuz; parça için ikinci gidiş gerekmez',
     ],
     beforeWeArrive: [
@@ -126,7 +126,7 @@ export const servicesA: Service[] = [
     description: [
       'Elektrik gidince ilk soru şudur: sorun bizde mi, dışarıda mı? Basit bir kontrol var. Komşunun ya da apartman merdiveninin lambası yanıyorsa dağıtım şirketinin kesintisi değildir, sorun sizin sayacınızdan sonrasındadır. Bu durumda dağıtım şirketini beklemek zaman kaybıdır; iç tesisat arızasına biz bakarız.',
       'Kısmi kesinti daha yanıltıcıdır. Salon aydınlatması çalışır, mutfak prizleri ölüdür. Ya da lambalar bir parlayıp bir sönükleşir, cihazlar tuhaf sesler çıkarır. Bu ikincisi çoğu zaman nötr kopmasıdır ve cihazlara zarar verebilir; bunu duyduğumuzda öncelik veririz.',
-      'Sayaç kutusundaki ana şalter, kolon hattı, daire panosundaki ana sigorta ve hat sigortaları sırayla kontrol edilir. Kopan nötr, yanan ana şalter ya da gevşemiş kolon bağlantısı ölçü aletiyle bulunur, aynı ziyarette onarılır.',
+      'Sayaç kutusundaki ana şalter, kolon hattı, daire panosundaki ana sigorta ve hat sigortaları sırayla kontrol edilir. Kopan nötr, yanan ana şalter ya da gevşemiş kolon bağlantısı ölçü aletiyle bulunur, aynı ziyarette tamir edilir.',
     ],
     symptoms: [
       'Komşularda elektrik var, sizde hiç yok',
@@ -139,7 +139,7 @@ export const servicesA: Service[] = [
     whatWeDo: [
       'Telefonda birkaç soruyla dağıtım arızası ile iç tesisat arızasını ayırırız',
       'Sayaç çıkışı, kolon hattı ve daire panosunda gerilim ölçeriz; kesintinin hangi noktada başladığını buluruz',
-      'Nötr kopması varsa cihazlarınızı korumak için ana şalteri indirip önce onu onarırız',
+      'Nötr kopması varsa cihazlarınızı korumak için ana şalteri indirip önce onu tamir ederiz',
       'Yanmış ana şalteri ya da hat sigortasını uygun değerde yenisiyle değiştiririz',
       'Gevşemiş ya da ısınıp kararmış klemensleri yeniler, bağlantıları sıkarız',
       'Elektriği hat hat vererek her odayı test eder, sonra teslim ederiz',
@@ -166,7 +166,7 @@ export const servicesA: Service[] = [
       },
       {
         q: 'Elektrik kesintisi sonrası bazı prizler çalışmıyor, sebebi ne olabilir?',
-        a: 'Kesinti anındaki ani gerilim o hattın sigortasını ya da rölesini düşürmüş olabilir; bazen de zaten gevşek bir bağlantı o anda kopar. Panodan başlayarak hattı ölçüp onarırız.',
+        a: 'Kesinti anındaki ani gerilim o hattın sigortasını ya da rölesini düşürmüş olabilir; bazen de zaten gevşek bir bağlantı o anda kopar. Panodan başlayarak hattı ölçüp tamir ederiz.',
       },
     ],
     seoTitle: 'Kısmi Elektrik Kesintisi | Ankara Acil Elektrikçi | Demir Elektrik Ankara',
@@ -272,7 +272,7 @@ export const servicesA: Service[] = [
     faq: [
       {
         q: 'Prizden kıvılcım çıkması tehlikeli mi, hemen aramalı mıyım?',
-        a: 'Evet. Kıvılcım gevşek temasın ısındığını gösterir; devamı erime ve yanık kokusudur. Prizi kullanmayı bırakın, sigortayı indirin, aynı gün gelip onaralım.',
+        a: 'Evet. Kıvılcım gevşek temasın ısındığını gösterir; devamı erime ve yanık kokusudur. Prizi kullanmayı bırakın, sigortayı indirin, aynı gün gelip tamir edelim.',
       },
       {
         q: 'Anahtar bazen çalışıyor bazen çalışmıyor, sadece anahtarı değiştirmek yeter mi?',
@@ -284,7 +284,7 @@ export const servicesA: Service[] = [
       },
     ],
     seoTitle: 'Priz ve Anahtar Tamiri | Ankara Acil Elektrikçi | Demir Elektrik Ankara',
-    seoDescription: 'Kıvılcım çıkaran priz, yanık kokusu, gevşek priz, çalışmayan anahtar ve eriyen kablo arızalarına Ankara genelinde aynı gün onarım, net fiyat. 0506 092 58 16',
+    seoDescription: 'Kıvılcım çıkaran priz, yanık kokusu, gevşek priz, çalışmayan anahtar ve eriyen kablo arızalarına Ankara genelinde aynı gün tamir, net fiyat. 0506 092 58 16',
     featured: true,
     order: 5,
   },

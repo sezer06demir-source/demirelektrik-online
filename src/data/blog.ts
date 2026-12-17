@@ -261,7 +261,7 @@ export const posts: BlogPost[] = [
       },
       {
         q: 'Taşınmadan önce tam bir elektrik kontrolü ne kadar sürer?',
-        a: 'Ortalama bir daire için yaklaşık bir iki saat. Pano, kaçak akım rölesi testi, prizlerde toprak ölçümü ve varsa sorunlu bağlantıların tespitini kapsar. Onarım gerekirse keşif sonrası net fiyatı söylüyoruz.',
+        a: 'Ortalama bir daire için yaklaşık bir iki saat. Pano, kaçak akım rölesi testi, prizlerde toprak ölçümü ve varsa sorunlu bağlantıların tespitini kapsar. Tamir gerekirse keşif sonrası net fiyatı söylüyoruz.',
       },
       {
         q: 'Eryaman’a aynı gün gelebiliyor musunuz?',
@@ -393,8 +393,8 @@ export const posts: BlogPost[] = [
       {
         h: "Göksu'da kaçak akım arızasına nasıl müdahale ediyoruz?",
         p: [
-          "Sincan'daki merkezimizden Göksu'ya 15-20 dakikada geliyoruz. Panoyu ve rölenin kendisini kontrol ettikten sonra hatları tek tek ayırarak kaçağın hangi grupta olduğunu ölçüyoruz; sebep bir cihazsa söylüyoruz, hattaysa yerinde onarıyoruz.",
-          'Rezidans ve sitelerde teknik odaya erişim ya da kat panosu yetkisi gerekiyorsa yönetimle biz görüşüyoruz; siz sadece arızayı tarif ediyorsunuz. Haftanın 7 günü 08:00-23:00 arasında bu çağrılara çıkıyoruz, işe başlamadan fiyatı söylüyoruz.',
+          "Sincan'daki merkezimizden Göksu'ya 15-20 dakikada geliyoruz. Panoyu ve rölenin kendisini kontrol ettikten sonra hatları tek tek ayırarak kaçağın hangi grupta olduğunu ölçüyoruz; sebep bir cihazsa söylüyoruz, hattaysa yerinde tamir ediyoruz.",
+          'Rezidans ve sitelerde makine dairesine erişim ya da kat panosu yetkisi gerekiyorsa yönetimle biz görüşüyoruz; siz sadece arızayı tarif ediyorsunuz. Haftanın 7 günü 08:00-23:00 arasında bu çağrılara çıkıyoruz, işe başlamadan fiyatı söylüyoruz.',
         ],
       },
     ],
@@ -1017,7 +1017,7 @@ export const posts: BlogPost[] = [
       {
         h: 'Sincan’da kaçak akım rölesi montajına nasıl geliyorum?',
         p: [
-          'Telefonda panonuzda röle olup olmadığını, varsa sık atıp atmadığını sorarım. Aracımda 30 mA’lik iki ve dört kutuplu röle hep bulunur; montajı, nötr düzenlemesini ve testi genelde tek gelişte bitiririm. Hatta gerçek bir kaçak çıkarsa önce yerini bulur, ne yapılacağını ve fiyatını söyleyip onayınızla onarırım.',
+          'Telefonda panonuzda röle olup olmadığını, varsa sık atıp atmadığını sorarım. Aracımda 30 mA’lik iki ve dört kutuplu röle hep bulunur; montajı, nötr düzenlemesini ve testi genelde tek gelişte bitiririm. Hatta gerçek bir kaçak çıkarsa önce yerini bulur, ne yapılacağını ve fiyatını söyleyip onayınızla tamir ederim.',
           'Merkezimiz Sincan Melih Gökçek Bulvarı No:19/A’da. Atatürk, Pınarbaşı, Plevne, Fatih ve Törekent’e çoğu zaman 15-20 dakikada gelirim. Haftanın her günü 08:00-23:00 arası 0506 092 58 16’dan ulaşabilirsiniz.',
         ],
       },
@@ -1437,7 +1437,7 @@ export const posts: BlogPost[] = [
     slug: 'eryaman-elektrik-ustasi-ariza-tespiti-adim-adim',
     title: 'Etimesgut Eryaman Elektrik Ustası 0506 092 58 16 | Arıza Tespiti Adım Adım Nasıl Yapılır?',
     description:
-      'Etimesgut Eryaman’da elektrik ustası evinize gelince arızayı nasıl bulur? Pano, ölçüm, hat ayırma ve onarım adımlarını acil servis ustası sırasıyla anlatıyor. Eryaman elektrik ustası: 0506 092 58 16.',
+      'Etimesgut Eryaman’da elektrik ustası evinize gelince arızayı nasıl bulur? Pano, ölçüm, hat ayırma ve tamir adımlarını acil servis ustası sırasıyla anlatıyor. Eryaman elektrik ustası: 0506 092 58 16.',
     keyword: 'Etimesgut Eryaman elektrik ustası',
     date: '2026-11-19',
     readingMin: 6,
@@ -1473,14 +1473,14 @@ export const posts: BlogPost[] = [
         h: '4. adım: hattı bölüp arızayı daraltmak',
         p: [
           'Kısa cevap: arızalı hattaki buat ve prizleri sırayla açıp hattı parçalara ayırırız. Her parçayı ayrı ölçeriz; arıza hangi parçada kalırsa oraya odaklanırız.',
-          'Bu yöntemle duvar kırmadan, çoğu zaman bir iki kapak açarak arızanın yerini buluruz. Mutfakta ve banyoda arıza genelde nem almış bir ek, ezilmiş bir kablo ya da içi su toplamış bir buattır. Onarımdan sonra aynı ölçümü tekrar yapar, değerin düzeldiğini size gösteririz.',
+          'Bu yöntemle duvar kırmadan, çoğu zaman bir iki kapak açarak arızanın yerini buluruz. Mutfakta ve banyoda arıza genelde nem almış bir ek, ezilmiş bir kablo ya da içi su toplamış bir buattır. Tamirden sonra aynı ölçümü tekrar yapar, değerin düzeldiğini size gösteririz.',
         ],
       },
       {
-        h: '5. adım: söylemek, onaylatmak, onarmak',
+        h: '5. adım: söylemek, onaylatmak, tamir etmek',
         p: [
-          'Kısa cevap: arızanın ne olduğunu, ne yapılacağını ve ücreti işe başlamadan söyleriz. Onaylarsanız onarır, sonra son ölçümü yaparız. Demir Elektrik acil servis olarak Eryaman’a her gün 08:00–23:00 arası çıkıyoruz: 0506 092 58 16.',
-          'Ölçüm sonunda hattın artık onarılmaya değmeyecek kadar yıprandığı çıkarsa bunu da söylüyoruz. Ev ve işyeri için elektrik tesisatı yenilemeyi Eryaman’da aynı ekip, aynı düzenle yapıyor; hangi hattın kalıp hangisinin değişeceğini ölçüme göre belirliyoruz.',
+          'Kısa cevap: arızanın ne olduğunu, ne yapılacağını ve ücreti işe başlamadan söyleriz. Onaylarsanız tamir eder, sonra son ölçümü yaparız. Demir Elektrik acil servis olarak Eryaman’a her gün 08:00–23:00 arası çıkıyoruz: 0506 092 58 16.',
+          'Ölçüm sonunda hattın artık tamir edilmeye değmeyecek kadar yıprandığı çıkarsa bunu da söylüyoruz. Ev ve işyeri için elektrik tesisatı yenilemeyi Eryaman’da aynı ekip, aynı düzenle yapıyor; hangi hattın kalıp hangisinin değişeceğini ölçüme göre belirliyoruz.',
         ],
       },
     ],
@@ -1549,15 +1549,15 @@ export const posts: BlogPost[] = [
       {
         h: 'Pano tamamen yenilenmeli mi?',
         p: [
-          'Kısa cevap: tek bir gevşek bağlantı varsa hayır; onu onarmak yeterli. Ama bara yanmışsa, sigortalar eskiyse, kaçak akım rölesi yoksa ya da birden fazla noktada ısınma izi varsa yenilemek daha doğrudur.',
-          'Karar vermeden önce panonun içini size gösterir, neyin onarılabilir neyin değişmesi gerektiğini anlatırız. Fiyat işe başlamadan söylenir.',
+          'Kısa cevap: tek bir gevşek bağlantı varsa hayır; onu tamir etmek yeterli. Ama bara yanmışsa, sigortalar eskiyse, kaçak akım rölesi yoksa ya da birden fazla noktada ısınma izi varsa yenilemek daha doğrudur.',
+          'Karar vermeden önce panonun içini size gösterir, neyin tamir edilebilir neyin değişmesi gerektiğini anlatırız. Fiyat işe başlamadan söylenir.',
         ],
       },
       {
         h: 'Ümitköy’e ne kadar sürede geliyoruz?',
         p: [
           'Demir Elektrik acil servis olarak Ümitköy, Çayyolu, Yaşamkent ve Konutkent’e her gün çıkıyoruz. Haftanın her günü 08:00–23:00 arası 0506 092 58 16’dan ulaşabilirsiniz.',
-          'Pano onarımının yanında ev ve işyeri elektrik tesisatı da yapıyoruz. Ümitköy’de eski bir sitede tesisatı yenilemek ya da bir ofisin, dükkânın hatlarını baştan kurmak gerekiyorsa keşifle başlıyoruz.',
+          'Pano tamirinin yanında ev ve işyeri elektrik tesisatı da yapıyoruz. Ümitköy’de eski bir sitede tesisatı yenilemek ya da bir ofisin, dükkânın hatlarını baştan kurmak gerekiyorsa keşifle başlıyoruz.',
         ],
       },
     ],
@@ -1642,11 +1642,11 @@ export const posts: BlogPost[] = [
     faq: [
       {
         q: 'Yağmurda kaçak akım rölesi atıyor, röle mi bozuk?',
-        a: 'Genellikle hayır. Dışarıdaki bir priz, armatür ya da buata su girmiştir ve röle bu kaçağı algılayıp elektriği keser. Suyun girdiği noktanın onarılması gerekir.',
+        a: 'Genellikle hayır. Dışarıdaki bir priz, armatür ya da buata su girmiştir ve röle bu kaçağı algılayıp elektriği keser. Suyun girdiği noktanın tamir edilmesi gerekir.',
       },
       {
         q: 'Bahçe hattını iptal etsem olur mu?',
-        a: 'Geçici olarak o hattın sigortasını indirili bırakabilirsiniz. Ama kalıcı çözüm, suyun girdiği noktayı onarmak ve dış hatları ayrı bir röleye almaktır.',
+        a: 'Geçici olarak o hattın sigortasını indirili bırakabilirsiniz. Ama kalıcı çözüm, suyun girdiği noktayı tamir etmek ve dış hatları ayrı bir röleye almaktır.',
       },
       {
         q: 'Teras prizi nasıl olmalı?',
@@ -1654,7 +1654,7 @@ export const posts: BlogPost[] = [
       },
       {
         q: 'Yağmur yağarken gelir misiniz?',
-        a: 'Evet. Gelince önce arızalı hattı ayırıp evin geri kalanını çalışır hale getiriyoruz; dış mekândaki onarımı güvenli olunca tamamlıyoruz.',
+        a: 'Evet. Gelince önce arızalı hattı ayırıp evin geri kalanını çalışır hale getiriyoruz; dış mekândaki tamiri güvenli olunca tamamlıyoruz.',
       },
     ],
     related: [
@@ -1857,7 +1857,7 @@ export const posts: BlogPost[] = [
       {
         h: 'Elvankent’e geldiğimizde nasıl çalışıyoruz?',
         p: [
-          'Önce panoyu ve röleyi kontrol ediyor, sonra hattı bölerek kaçağın kaynağını ölçüyoruz. Sebep bir cihazsa söylüyoruz, bir hatsa onu onarıyoruz; sorun gerçekten ortak alandan geliyorsa site yönetimiyle birlikte ilerliyoruz. 0506 092 58 16 numarasından 08:00–23:00 arası ulaşabilirsiniz, aynı gün ölçüme geliyoruz.',
+          'Önce panoyu ve röleyi kontrol ediyor, sonra hattı bölerek kaçağın kaynağını ölçüyoruz. Sebep bir cihazsa söylüyoruz, bir hatsa onu tamir ediyoruz; sorun gerçekten ortak alandan geliyorsa site yönetimiyle birlikte ilerliyoruz. 0506 092 58 16 numarasından 08:00–23:00 arası ulaşabilirsiniz, aynı gün ölçüme geliyoruz.',
           'Telefonda kesin sebep söylemiyoruz, çünkü aynı belirtinin arkasında tamamen farklı kaynaklar çıkabiliyor. Gelince ölçüp net fiyatı söylüyor, onayınızla işe başlıyoruz.',
         ],
       },

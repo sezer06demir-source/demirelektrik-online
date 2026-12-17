@@ -132,7 +132,7 @@ export const etimesgutNeighborhoods: Neighborhood[] = [
       intro: [
         'Göksu son yıllarda yükselen site ve rezidans bölgesi. Binalar yeni ama arıza yok anlamına gelmiyor. Yeni dairede ankastre ocak takılırken hat yetersiz kalıyor, klima için ayrı priz yok, sigorta ilk yaz atıyor. Göksu acil elektrikçi çağrıları çoğunlukla bu ilk kurulum eksiklerinden geliyor.',
         'Sincan\'dan Göksu\'ya 15–20 dakikada varıyoruz. Yeni bina panolarını tanıyoruz; kaçak akım rölesi, otomat sigorta ve hat ayrımı üzerinden telefonda hızlı ön teşhis koyabiliyoruz.',
-        'Rezidans yönetimleriyle çalışırken teknik odaya erişim, kat panosu yetkisi gibi konuları biz hallediyoruz. Siz sadece arızayı söylüyorsunuz, gerisini biz planlıyoruz.',
+        'Rezidans yönetimleriyle çalışırken makine dairesine erişim, kat panosu yetkisi gibi konuları biz hallediyoruz. Siz sadece arızayı söylüyorsunuz, gerisini biz planlıyoruz.',
       ],
       highlightedServices: ['ev-elektrik-tesisati', 'sigorta-atmasi', 'avize-spot-montaji', 'acil-elektrikci'],
       localNotes: [
@@ -164,7 +164,7 @@ export const etimesgutNeighborhoods: Neighborhood[] = [
           a: 'Klima muhtemelen oda prizinin hattından besleniyor ve o hat yeterli değil. Panodan klimaya ayrı hat çekip uygun sigortayla koruyoruz. Aynı gün yapılabilen bir iş.',
         },
         {
-          q: 'Göksu\'da rezidansta oturuyorum, teknik odaya erişim gerekiyor mu?',
+          q: 'Göksu\'da rezidansta oturuyorum, makine dairesine erişim gerekiyor mu?',
           a: 'Daire içi arızalarda çoğunlukla gerekmiyor. Kat panosu ya da ana hat söz konusuysa yönetimle biz görüşüp erişimi ayarlıyoruz.',
         },
         {

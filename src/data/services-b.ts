@@ -167,7 +167,7 @@ export const servicesB: Service[] = [
       },
       {
         q: 'Kompanzasyon cezası çıktı, ne yapıyorsunuz?',
-        a: 'Kompanzasyon panosunu açar, kondansatör ve rölenin çalışıp çalışmadığını ölçeriz. Sorun panodaysa onarırız; büyük bir sistem gerekiyorsa ne lazım olduğunu net söyleriz.',
+        a: 'Kompanzasyon panosunu açar, kondansatör ve rölenin çalışıp çalışmadığını ölçeriz. Sorun panodaysa tamir ederiz; büyük bir sistem gerekiyorsa ne lazım olduğunu net söyleriz.',
       },
     ],
     seoTitle: 'İş Yeri Elektrik Servisi | Ankara Acil Elektrikçi | Demir Elektrik Ankara',
@@ -221,7 +221,7 @@ export const servicesB: Service[] = [
       },
       {
         q: 'Diafon hattı arızasında bütün sistemi mi değiştirmek gerekir?',
-        a: 'Çoğu zaman gerekmez. Sorun genelde giriş panelindeki tek bir bağlantı ya da kopuk bir hat olur; onu bulup onarırız, sistem değişimini ancak parça bulunamıyorsa öneririz.',
+        a: 'Çoğu zaman gerekmez. Sorun genelde giriş panelindeki tek bir bağlantı ya da kopuk bir hat olur; onu bulup tamir ederiz, sistem değişimini ancak parça bulunamıyorsa öneririz.',
       },
       {
         q: 'Hidrofor çalışmıyor, aynı gün gelebilir misiniz?',
@@ -315,7 +315,7 @@ export const servicesB: Service[] = [
       'Panoda kontaktör, termik röle, zaman rölesi ve faz koruma rölesini tek tek test eder, arızalı olanı aynı güç sınıfında yenisiyle değiştiririz',
       'Üç faz gerilim ve akımlarını motor yük altındayken ölçer, dengesizlik ya da gevşek nötr varsa kaynağını buluruz',
       'Motor besleme hattında kablo kesiti, sigorta değeri ve bağlantı sıkılığını kontrol eder, ısınan noktaları düzeltiriz',
-      'Start-stop buton devresi, acil stop ve sınır şalteri bağlantılarını gözden geçirir, kopuk kumanda hattını onarırız',
+      'Start-stop buton devresi, acil stop ve sınır şalteri bağlantılarını gözden geçirir, kopuk kumanda hattını tamir ederiz',
       'Yeni tezgâh ya da motor için besleme hattı çeker, panoya uygun şalter ve termik ile bağlarız',
       'Müdahaleyi vardiya arasına ya da kapanış sonrasına planlar, hangi hattın ne kadar süre duracağını önceden söyleriz',
     ],

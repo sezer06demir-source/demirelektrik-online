@@ -198,7 +198,7 @@ export const yenimahalleNeighborhoods: Neighborhood[] = [
       landmarks: [
         'OSTİM Organize Sanayi Bölgesi',
         'OSTİM Metro İstasyonu',
-        'OSTİM Teknik Üniversitesi çevresi',
+        'OSTİM Organize Sanayi çevresi',
         'Anadolu Bulvarı',
         'Macunköy Metro İstasyonu çevresi',
         'Ostim Merkez',
